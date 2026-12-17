@@ -31,4 +31,4 @@ Publish the contents of `dist/` to a static web host. The relative base allows h
 - `src/style.css` contains responsive styles and animations.
 - `public/` holds the logo and illustrative images.
 
-The survey recording is pending. The WhatsApp flow and sponsored posts are demonstrations. The site does not send messages, collect contact details or run ads.
+The survey play button opens the Rajam field survey recording in Google Drive. The WhatsApp flow and sponsored posts are demonstrations. The site does not send messages, collect contact details or run ads.

@@ -227,16 +227,18 @@ export function Survey() {
       <div className="wrap">
         <small>Real-world research</small>
         <h2>The Voice of Parents</h2>
-        <div className="video">
-          <video
-            playsInline
-            poster="photo1.webp"
-            aria-label="Rajam field survey"
-          ></video>
-          <div>
-            <h3>Rajam field survey video</h3>Recording pending
-          </div>
-        </div>
+        <a
+          className="survey-video"
+          href="https://drive.google.com/file/d/1S1fWN-jtRNJ-WPvQa4S3rDnER9cfe8-e/view"
+          aria-label="Play the Rajam field survey video on Google Drive"
+        >
+          <img src="photo1.webp" alt="" />
+          <span aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7 4L20 12L7 20Z" />
+            </svg>
+          </span>
+        </a>
         <h3>
           Beyond Admissions. Beyond Marketing.
           <br />

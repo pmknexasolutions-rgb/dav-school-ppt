@@ -488,8 +488,7 @@ button.selected,
   padding: 14px 0;
   border-bottom: 1px solid #d9e3ec;
 }
-.advert h3,
-.video h3 {
+.advert h3 {
   margin-top: 10px;
 }
 #ideas,
@@ -504,25 +503,46 @@ li::marker {
   display: flex;
   gap: 15px;
 }
-.video {
+.survey-video {
   position: relative;
+  display: grid;
+  place-items: center;
   max-width: 850px;
   margin: auto;
   border-radius: 18px;
   overflow: hidden;
+  background: #041b39;
 }
-.video video {
+.survey-video img {
   display: block;
   width: 100%;
-  aspect-ratio: 16/9;
+  aspect-ratio: 16 / 9;
   object-fit: cover;
+  opacity: 0.48;
 }
-.video div {
+.survey-video span {
   position: absolute;
-  inset: 0;
   display: grid;
-  place-content: center;
-  background: #041b39ad;
+  place-items: center;
+  width: clamp(60px, 8vw, 92px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: white;
+  color: var(--blue);
+  box-shadow: 0 5px 24px #00132c55;
+  transition: transform 0.2s, background 0.2s;
+}
+.survey-video svg {
+  width: 55%;
+}
+.survey-video:is(:hover, :focus-visible) span {
+  transform: scale(1.07);
+  background: var(--green);
+  color: var(--navy);
+}
+.survey-video:focus-visible {
+  outline: 3px solid var(--green);
+  outline-offset: 5px;
 }
 footer {
   font-size: 14px;
@@ -694,9 +714,6 @@ footer {
   #days button {
     padding: 8px 6px;
     font-size: 14px;
-  }
-  .video h3 {
-    font-size: 19px;
   }
 }
 @media (max-width: 380px) {
