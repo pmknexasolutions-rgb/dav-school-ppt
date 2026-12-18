@@ -63,10 +63,23 @@ function Header() {
             </a>
           ))}
         </nav>
-        <a className="btn watch" href="#survey" onClick={() => setOpen(false)}>
-          <Icon name="play" />
-          Survey Video
-        </a>
+        <div className="header-actions">
+          <a
+            className="btn watch download"
+            href="DAV-School-Strategic-Proposal.pdf"
+            download="DAV-School-Strategic-Proposal.pdf"
+            aria-label="Download Strategic Proposal PDF"
+            title="Download Strategic Proposal PDF"
+            onClick={() => setOpen(false)}
+          >
+            <Icon name="download" />
+            Download PDF
+          </a>
+          <a className="btn watch" href="#survey" onClick={() => setOpen(false)}>
+            <Icon name="play" />
+            Survey Video
+          </a>
+        </div>
         <button
           id="menu"
           aria-label="Toggle menu"
